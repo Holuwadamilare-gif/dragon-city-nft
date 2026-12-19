@@ -5,5 +5,7 @@
   "mintPriceNano": "100000000",
   "royaltyBasisPoints": 500,
   "royaltyDestination": "UQAJyBsSVwRTVzJgrqlQ6EgDtb6Y8gQ-_ktaJuZITH9tayNW",
-  "telegram": "https://t.me/tinabil20"
+  "telegram": "https://t.me/tinabil20",
+  "collectionContentUrl": "https://raw.githubusercontent.com/Holuwadamilare-gif/dragon-city-nft/main/collection.json",
+  "itemMetadataBaseUrl": "https://raw.githubusercontent.com/Holuwadamilare-gif/dragon-city-nft/main/assets/items/"
 }
