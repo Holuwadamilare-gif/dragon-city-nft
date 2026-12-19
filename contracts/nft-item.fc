@@ -1,0 +1,22 @@
+#include "stdlib.fc";
+
+() recv_internal(int my_balance, int msg_value, cell in_msg_full, slice in_msg_body) impure {
+  ;; TEP-62 item contract placeholder.
+  ;; Add get_nft_data, ownership, transfer, and on-chain metadata methods here.
+  return ();
+}
+
+(
+  int,
+  int,
+  int,
+  slice,
+  cell
+) get_nft_data() method_id {
+  int init = 0;
+  int index = 0;
+  int collection_address = 0;
+  slice owner_address = begin_cell().end_cell().begin_parse();
+  cell individual_content = begin_cell().end_cell();
+  return (init, index, collection_address, owner_address, individual_content);
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Dragon City",
+  "network": "testnet",
+  "supply": 1000,
+  "mintPriceNano": "100000000",
+  "royaltyBasisPoints": 500,
+  "royaltyDestination": "UQAJyBsSVwRTVzJgrqlQ6EgDtb6Y8gQ-_ktaJuZITH9tayNW",
+  "telegram": "https://t.me/tinabil20"
+}

@@ -1,0 +1,23 @@
+#include "stdlib.fc";
+
+() recv_internal(int my_balance, int msg_value, cell in_msg_full, slice in_msg_body) impure {
+  ;; TEP-62 collection contract placeholder.
+  ;; Add deployment authority, mint rules, item-address derivation,
+  ;; collection metadata, royalty, and mint-price validation here.
+  return ();
+}
+
+(
+  int,
+  cell,
+  slice,
+  cell,
+  cell
+) get_collection_data() method_id {
+  int next_index = 0;
+  cell collection_content = begin_cell().store_uint(0, 8).end_cell();
+  slice owner_address = begin_cell().end_cell().begin_parse();
+  cell item_code = begin_cell().end_cell();
+  cell royalty_params = begin_cell().store_uint(500, 16).end_cell();
+  return (next_index, collection_content, owner_address, item_code, royalty_params);
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Dragon City",
+  "description": "A 1,000-item fantasy dragon city collection.",
+  "image": "",
+  "cover_image": "",
+  "item_count": 1000,
+  "seller_fee_basis_points": 500,
+  "fee_recipient": "UQAJyBsSVwRTVzJgrqlQ6EgDtb6Y8gQ-_ktaJuZITH9tayNW",
+  "external_url": "https://t.me/tinabil20",
+  "attributes": [
+    {
+      "trait_type": "Network",
+      "value": "TON Testnet"
+    },
+    {
+      "trait_type": "Creator",
+      "value": "Holuwadamilare-gif"
+    }
+  ]
+}

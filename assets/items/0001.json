@@ -1,0 +1,15 @@
+{
+  "name": "Dragon City #0001",
+  "description": "A fantasy dragon city collectible.",
+  "image": "",
+  "attributes": [
+    {
+      "trait_type": "Collection",
+      "value": "Dragon City"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "1 of 1000"
+    }
+  ]
+}
