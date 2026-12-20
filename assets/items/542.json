@@ -1,0 +1,60 @@
+{
+  "name": "Dragon City #542",
+  "description": "A fantasy dragon city collectible.",
+  "image": "https://raw.githubusercontent.com/Holuwadamilare-gif/dragon-city-nft/main/assets/items/542.png",
+  "external_url": "https://t.me/tinabil20",
+  "attributes": [
+    {
+      "trait_type": "Edition",
+      "value": "542 of 1000"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Package",
+      "value": "Ember Hatchling"
+    },
+    {
+      "trait_type": "Dragon Color",
+      "value": "Midnight Blue"
+    },
+    {
+      "trait_type": "Breath",
+      "value": "Prism Crystal Nova"
+    },
+    {
+      "trait_type": "Wings",
+      "value": "Midnight Wings"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Ember Orange"
+    },
+    {
+      "trait_type": "Horns",
+      "value": "Curved Gold Horns"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Floating Islands"
+    },
+    {
+      "trait_type": "City District",
+      "value": "Bridge District"
+    },
+    {
+      "trait_type": "Aura",
+      "value": "Blue Crystal Shards"
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 4313
+    },
+    {
+      "trait_type": "Generation",
+      "value": "Genesis"
+    }
+  ]
+}

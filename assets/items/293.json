@@ -1,0 +1,60 @@
+{
+  "name": "Dragon City #293",
+  "description": "A fantasy dragon city collectible.",
+  "image": "https://raw.githubusercontent.com/Holuwadamilare-gif/dragon-city-nft/main/assets/items/293.png",
+  "external_url": "https://t.me/tinabil20",
+  "attributes": [
+    {
+      "trait_type": "Edition",
+      "value": "293 of 1000"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Package",
+      "value": "Crystal Wing"
+    },
+    {
+      "trait_type": "Dragon Color",
+      "value": "Crystal White"
+    },
+    {
+      "trait_type": "Breath",
+      "value": "Blue Crystal Fire"
+    },
+    {
+      "trait_type": "Wings",
+      "value": "Aurora Crystal Wings"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sapphire Blue"
+    },
+    {
+      "trait_type": "Horns",
+      "value": "Crown Horns"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Waterfall Bridges"
+    },
+    {
+      "trait_type": "City District",
+      "value": "Bridge District"
+    },
+    {
+      "trait_type": "Aura",
+      "value": "Ember Sparks"
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 2935
+    },
+    {
+      "trait_type": "Generation",
+      "value": "Genesis"
+    }
+  ]
+}

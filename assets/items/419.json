@@ -1,0 +1,60 @@
+{
+  "name": "Dragon City #419",
+  "description": "A fantasy dragon city collectible.",
+  "image": "https://raw.githubusercontent.com/Holuwadamilare-gif/dragon-city-nft/main/assets/items/419.png",
+  "external_url": "https://t.me/tinabil20",
+  "attributes": [
+    {
+      "trait_type": "Edition",
+      "value": "419 of 1000"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Package",
+      "value": "Ember Hatchling"
+    },
+    {
+      "trait_type": "Dragon Color",
+      "value": "Midnight Blue"
+    },
+    {
+      "trait_type": "Breath",
+      "value": "Sapphire Flame"
+    },
+    {
+      "trait_type": "Wings",
+      "value": "Golden Sovereign Wings"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Molten Gold"
+    },
+    {
+      "trait_type": "Horns",
+      "value": "Crystal Horns"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Sunset City"
+    },
+    {
+      "trait_type": "City District",
+      "value": "Bridge District"
+    },
+    {
+      "trait_type": "Aura",
+      "value": "Blue Crystal Shards"
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 6504
+    },
+    {
+      "trait_type": "Generation",
+      "value": "Genesis"
+    }
+  ]
+}

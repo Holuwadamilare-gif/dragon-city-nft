@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { before, test } from 'node:test';
 import { compile } from '@ton/blueprint';
 import { Address, Cell, toNano } from '@ton/core';
@@ -82,8 +83,8 @@ test('deploys and mints sequential TEP-62 NFT items', async () => {
     'https://example.com/items/',
   );
   assert.equal(
-    contentSlice.loadRef().beginParse().loadBuffer(9).toString('utf8'),
-    '0001.json',
+    contentSlice.loadRef().beginParse().loadBuffer(6).toString('utf8'),
+    '1.json',
   );
 
   const attacker = await blockchain.treasury('attacker');
@@ -124,9 +125,50 @@ test('minting cannot exceed the configured supply', async () => {
   assert.equal(mintConfig.maxSupply, 1);
 });
 
-test('deployment preflight blocks the unfinished placeholder artwork', () => {
+test('deployment preflight blocks until item artwork is present', () => {
   assert.throws(
-    () => assertMetadataReady(1000),
-    /Set collection\.json image to a public HTTPS artwork URL before deployment/,
+    () => assertMetadataReady(),
+    /Missing 1000 item artwork PNG/,
   );
+});
+
+test('generated metadata matches the published trait distributions', () => {
+  const packages = JSON.parse(readFileSync('packages.json', 'utf8')) as {
+    rarity: string;
+    name: string;
+    count: number;
+  }[];
+  const traits = JSON.parse(readFileSync('attributes.json', 'utf8')) as Record<
+    string,
+    { value: string; count: number }[]
+  >;
+  const counts = new Map<string, number>();
+
+  for (let edition = 1; edition <= 1000; edition += 1) {
+    const item = JSON.parse(
+      readFileSync(`assets/items/${edition}.json`, 'utf8'),
+    ) as { attributes: { trait_type: string; value: string | number }[] };
+    for (const { trait_type, value } of item.attributes) {
+      const key = `${trait_type}\0${value}`;
+      counts.set(key, (counts.get(key) ?? 0) + 1);
+    }
+    const powerLevel = item.attributes.find(
+      ({ trait_type }) => trait_type === 'Power Level',
+    )?.value;
+    assert(
+      typeof powerLevel === 'number' && powerLevel >= 1 && powerLevel <= 10_000,
+    );
+  }
+
+  for (const pack of packages) {
+    assert.equal(counts.get(`Package\0${pack.name}`), pack.count);
+    assert.equal(counts.get(`Rarity\0${pack.rarity}`), pack.count);
+  }
+  for (const [trait, values] of Object.entries(traits)) {
+    for (const { value, count } of values) {
+      assert.equal(counts.get(`${trait}\0${value}`), count, `${trait}: ${value}`);
+    }
+  }
+  assert.equal(counts.get('Generation\0Genesis'), 1000);
+  assert.equal(counts.get('Rarity\u00001/1 Genesis'), 1);
 });

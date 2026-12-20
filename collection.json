@@ -1,8 +1,8 @@
 {
   "name": "Dragon City",
   "description": "A 1,000-item fantasy dragon city collection.",
-  "image": "",
-  "cover_image": "",
+  "image": "https://raw.githubusercontent.com/Holuwadamilare-gif/dragon-city-nft/main/assets/items/1.png",
+  "cover_image": "https://raw.githubusercontent.com/Holuwadamilare-gif/dragon-city-nft/main/assets/items/1.png",
   "item_count": 1000,
   "seller_fee_basis_points": 500,
   "fee_recipient": "UQAJyBsSVwRTVzJgrqlQ6EgDtb6Y8gQ-_ktaJuZITH9tayNW",
@@ -15,6 +15,10 @@
     {
       "trait_type": "Creator",
       "value": "Holuwadamilare-gif"
+    },
+    {
+      "trait_type": "Generation",
+      "value": "Genesis"
     }
   ]
 }

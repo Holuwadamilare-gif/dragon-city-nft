@@ -21,9 +21,23 @@ The FunC collection and item contracts implement the TEP-62 NFT getters, NFT own
 
 The mint transaction must attach at least 0.25 TON: 0.1 TON mint price, 0.05 TON item deployment value, and a 0.1 TON fee reserve. Unused value is returned to the buyer. Network fees can change; test each mint on Testnet before a public launch.
 
-The deployment script is Testnet-only and refuses to deploy until `collection.json` has a public HTTPS image and all 1,000 item JSON files have public HTTPS images. Upload artwork and metadata to a stable public host before deployment; update `collectionContentUrl` and `itemMetadataBaseUrl` in `config.json` if you use a different host.
+`packages.json` and `attributes.json` define the edition and trait counts. The 1,000 editions use all requested categories (rarity, package, dragon color, breath, wings, eyes, horns, background, city district, aura, power level, and generation). The unique `1/1 Genesis` / `The First Dragon` edition is item 1000. Generate `1.json` through `1000.json` deterministically from those distributions:
 
-Install and build:
+```sh
+npm run generate:items
+```
+
+The generated editions use the matching public image URL pattern `assets/items/1.png` through `assets/items/1000.png`; upload those artwork files before deployment. The Testnet-only deployment script runs the validator and refuses to proceed unless all 1,000 metadata files, exact trait totals, and corresponding artwork files are present.
+
+After uploading matching artwork files as `assets/items/1.png` through `assets/items/1000.png`, verify the full collection:
+
+```sh
+npm run validate:metadata
+```
+
+The validator checks edition files, exact rarity/package/trait counts, image URLs, and the local artwork files. `npm run validate:metadata` intentionally fails until all 1,000 PNG images are present.
+
+Install dependencies and build:
 
 ```sh
 npm install
@@ -42,4 +56,4 @@ The connected wallet becomes collection owner. Mint from a connected Testnet wal
 DRAGON_CITY_COLLECTION_ADDRESS=<deployed-address> npm run mint:testnet
 ```
 
-`npm run validate:metadata` checks the collection configuration and available item metadata. Testnet deployment and minting require a funded Testnet wallet; never put seed phrases or private keys in the repository.
+Testnet deployment and minting require a funded Testnet wallet; never put seed phrases or private keys in the repository.

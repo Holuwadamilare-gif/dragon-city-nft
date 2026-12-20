@@ -1,0 +1,60 @@
+{
+  "name": "Dragon City #178",
+  "description": "A fantasy dragon city collectible.",
+  "image": "https://raw.githubusercontent.com/Holuwadamilare-gif/dragon-city-nft/main/assets/items/178.png",
+  "external_url": "https://t.me/tinabil20",
+  "attributes": [
+    {
+      "trait_type": "Edition",
+      "value": "178 of 1000"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Package",
+      "value": "Crystal Wing"
+    },
+    {
+      "trait_type": "Dragon Color",
+      "value": "Golden"
+    },
+    {
+      "trait_type": "Breath",
+      "value": "Golden Flame"
+    },
+    {
+      "trait_type": "Wings",
+      "value": "Midnight Wings"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Genesis Prism"
+    },
+    {
+      "trait_type": "Horns",
+      "value": "Genesis Crown"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Sunset City"
+    },
+    {
+      "trait_type": "City District",
+      "value": "Floating District"
+    },
+    {
+      "trait_type": "Aura",
+      "value": "Blue Crystal Shards"
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 6395
+    },
+    {
+      "trait_type": "Generation",
+      "value": "Genesis"
+    }
+  ]
+}
