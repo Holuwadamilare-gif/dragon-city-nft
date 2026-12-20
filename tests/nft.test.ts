@@ -127,6 +127,6 @@ test('minting cannot exceed the configured supply', async () => {
 test('deployment preflight blocks the unfinished placeholder artwork', () => {
   assert.throws(
     () => assertMetadataReady(1000),
-    /Set collection\.json image to a public HTTPS artwork URL before deployment/,
+    /assets\/items\/0001\.json must contain a public HTTPS image URL before deployment/,
   );
 });
