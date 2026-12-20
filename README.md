@@ -17,7 +17,12 @@ A 1,000-item fantasy dragon city NFT collection for the TON Testnet.
 
 ## Verified sources
 
-This source code compiles to the same exact bytecode that is found on-chain. Verification was carried out using the verification tool.
+Source verification is pending live on-chain confirmation.
+
+- Repository collection address: `EQCIt_40qQlMb-kJos_wKZvfT_Xnq-xceKXZLNzFUsP-hW91`
+- GetGems collection: [EQDhlVq6cknyPk_SCGZUoXZRbZixNODfcBMCZ3wDfDWLFze7](https://getgems.io/collection/EQDhlVq6cknyPk_SCGZUoXZRbZixNODfcBMCZ3wDfDWLFze7)
+
+The supplied BOC did not match the repository's compiled `NftCollection` or `NftItem` code hashes, so it has not been marked as verified.
 
 ## Contracts and deployment
 
