@@ -1,4 +1,4 @@
-# Dragon City NFT
+# https://github.com/Holuwadamilare-gif/dragon-city-nft/tree/main
 
 [Dragon City](assets/collection.png)
 
