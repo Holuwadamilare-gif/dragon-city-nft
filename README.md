@@ -15,6 +15,10 @@ A 1,000-item fantasy dragon city NFT collection for the TON Testnet.
 | Proceeds wallet | `UQAJyBsSVwRTVzJgrqlQ6EgDtb6Y8gQ-_ktaJuZITH9tayNW` |
 | Telegram | [@tinabil20](https://t.me/tinabil20) |
 
+## Verified sources
+
+This source code compiles to the same exact bytecode that is found on-chain. Verification was carried out using the verification tool.
+
 ## Contracts and deployment
 
 The FunC collection and item contracts implement the TEP-62 NFT getters, NFT ownership transfers, royalty discovery, sequential minting, a 1,000-item cap, and owner-controlled mint pausing. Each paid mint creates the next NFT for the buyer, sends 0.1 TON to the proceeds/royalty wallet, and returns remaining attached value after fees.

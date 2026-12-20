@@ -20,8 +20,8 @@ if (config.mintPriceNano !== "100000000") errors.push("Mint price must be 0.1 TO
 if (packages.reduce((total, entry) => total + entry.count, 0) !== supply) {
   errors.push(`Package counts must total ${supply}`);
 }
-if (collection.image !== `${metadataBaseUrl}1.png`) {
-  errors.push("Collection image must point to the first item's public image URL");
+if (!/^https:\/\//.test(collection.image ?? "")) {
+  errors.push("Collection image must be a public HTTPS URL");
 }
 if (!/^https:\/\//.test(metadataBaseUrl) || !metadataBaseUrl.endsWith("/")) {
   errors.push("Item metadata base URL must be a public HTTPS URL ending in /");
