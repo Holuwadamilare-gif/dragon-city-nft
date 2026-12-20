@@ -1,0 +1,60 @@
+{
+  "name": "Dragon City #75",
+  "description": "A fantasy dragon city collectible.",
+  "image": "https://raw.githubusercontent.com/Holuwadamilare-gif/dragon-city-nft/main/assets/items/75.png",
+  "external_url": "https://t.me/tinabil20",
+  "attributes": [
+    {
+      "trait_type": "Edition",
+      "value": "75 of 1000"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Package",
+      "value": "Ember Hatchling"
+    },
+    {
+      "trait_type": "Dragon Color",
+      "value": "Midnight Blue"
+    },
+    {
+      "trait_type": "Breath",
+      "value": "Orange Ember Fire"
+    },
+    {
+      "trait_type": "Wings",
+      "value": "Ember Wings"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Genesis Prism"
+    },
+    {
+      "trait_type": "Horns",
+      "value": "Crystal Horns"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Floating Islands"
+    },
+    {
+      "trait_type": "City District",
+      "value": "Ember District"
+    },
+    {
+      "trait_type": "Aura",
+      "value": "Ember Sparks"
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 3901
+    },
+    {
+      "trait_type": "Generation",
+      "value": "Genesis"
+    }
+  ]
+}

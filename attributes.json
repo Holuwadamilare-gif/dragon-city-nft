@@ -1,0 +1,64 @@
+{
+  "Dragon Color": [
+    { "value": "Ember Red", "count": 250 },
+    { "value": "Midnight Blue", "count": 200 },
+    { "value": "Sapphire", "count": 180 },
+    { "value": "Obsidian Black", "count": 150 },
+    { "value": "Golden", "count": 120 },
+    { "value": "Crystal White", "count": 70 },
+    { "value": "Aurora Prism", "count": 30 }
+  ],
+  "Breath": [
+    { "value": "Orange Ember Fire", "count": 350 },
+    { "value": "Golden Flame", "count": 250 },
+    { "value": "Sapphire Flame", "count": 200 },
+    { "value": "Blue Crystal Fire", "count": 150 },
+    { "value": "Prism Crystal Nova", "count": 50 }
+  ],
+  "Wings": [
+    { "value": "Ember Wings", "count": 300 },
+    { "value": "Midnight Wings", "count": 250 },
+    { "value": "Sapphire Crystal Wings", "count": 200 },
+    { "value": "Golden Sovereign Wings", "count": 150 },
+    { "value": "Aurora Crystal Wings", "count": 100 }
+  ],
+  "Eyes": [
+    { "value": "Ember Orange", "count": 300 },
+    { "value": "Molten Gold", "count": 250 },
+    { "value": "Sapphire Blue", "count": 200 },
+    { "value": "Crystal Cyan", "count": 150 },
+    { "value": "Genesis Prism", "count": 100 }
+  ],
+  "Horns": [
+    { "value": "Young Horns", "count": 300 },
+    { "value": "Curved Gold Horns", "count": 250 },
+    { "value": "Crystal Horns", "count": 200 },
+    { "value": "Crown Horns", "count": 150 },
+    { "value": "Genesis Crown", "count": 100 }
+  ],
+  "Background": [
+    { "value": "Sunset City", "count": 250 },
+    { "value": "Waterfall Bridges", "count": 200 },
+    { "value": "Floating Islands", "count": 180 },
+    { "value": "Sapphire Towers", "count": 150 },
+    { "value": "Crystal Night", "count": 120 },
+    { "value": "Golden Dawn", "count": 70 },
+    { "value": "Genesis Eclipse", "count": 30 }
+  ],
+  "City District": [
+    { "value": "Ember District", "count": 250 },
+    { "value": "River District", "count": 200 },
+    { "value": "Bridge District", "count": 180 },
+    { "value": "Sapphire District", "count": 150 },
+    { "value": "Floating District", "count": 120 },
+    { "value": "Sovereign District", "count": 70 },
+    { "value": "Genesis Throne", "count": 30 }
+  ],
+  "Aura": [
+    { "value": "None", "count": 400 },
+    { "value": "Ember Sparks", "count": 250 },
+    { "value": "Blue Crystal Shards", "count": 200 },
+    { "value": "Golden Halo", "count": 100 },
+    { "value": "Prism Nova Aura", "count": 50 }
+  ]
+}

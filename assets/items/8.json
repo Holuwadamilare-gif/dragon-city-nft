@@ -1,0 +1,60 @@
+{
+  "name": "Dragon City #8",
+  "description": "A fantasy dragon city collectible.",
+  "image": "https://raw.githubusercontent.com/Holuwadamilare-gif/dragon-city-nft/main/assets/items/8.png",
+  "external_url": "https://t.me/tinabil20",
+  "attributes": [
+    {
+      "trait_type": "Edition",
+      "value": "8 of 1000"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Package",
+      "value": "Crystal Wing"
+    },
+    {
+      "trait_type": "Dragon Color",
+      "value": "Ember Red"
+    },
+    {
+      "trait_type": "Breath",
+      "value": "Orange Ember Fire"
+    },
+    {
+      "trait_type": "Wings",
+      "value": "Golden Sovereign Wings"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Molten Gold"
+    },
+    {
+      "trait_type": "Horns",
+      "value": "Crown Horns"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Sunset City"
+    },
+    {
+      "trait_type": "City District",
+      "value": "Ember District"
+    },
+    {
+      "trait_type": "Aura",
+      "value": "Golden Halo"
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 2561
+    },
+    {
+      "trait_type": "Generation",
+      "value": "Genesis"
+    }
+  ]
+}

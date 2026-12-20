@@ -1,0 +1,60 @@
+{
+  "name": "Dragon City #665",
+  "description": "A fantasy dragon city collectible.",
+  "image": "https://raw.githubusercontent.com/Holuwadamilare-gif/dragon-city-nft/main/assets/items/665.png",
+  "external_url": "https://t.me/tinabil20",
+  "attributes": [
+    {
+      "trait_type": "Edition",
+      "value": "665 of 1000"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Mythic"
+    },
+    {
+      "trait_type": "Package",
+      "value": "Crystal Fire King"
+    },
+    {
+      "trait_type": "Dragon Color",
+      "value": "Crystal White"
+    },
+    {
+      "trait_type": "Breath",
+      "value": "Blue Crystal Fire"
+    },
+    {
+      "trait_type": "Wings",
+      "value": "Ember Wings"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sapphire Blue"
+    },
+    {
+      "trait_type": "Horns",
+      "value": "Curved Gold Horns"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Crystal Night"
+    },
+    {
+      "trait_type": "City District",
+      "value": "Bridge District"
+    },
+    {
+      "trait_type": "Aura",
+      "value": "Blue Crystal Shards"
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 8728
+    },
+    {
+      "trait_type": "Generation",
+      "value": "Genesis"
+    }
+  ]
+}

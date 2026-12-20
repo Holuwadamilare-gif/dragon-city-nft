@@ -1,0 +1,60 @@
+{
+  "name": "Dragon City #250",
+  "description": "A fantasy dragon city collectible.",
+  "image": "https://raw.githubusercontent.com/Holuwadamilare-gif/dragon-city-nft/main/assets/items/250.png",
+  "external_url": "https://t.me/tinabil20",
+  "attributes": [
+    {
+      "trait_type": "Edition",
+      "value": "250 of 1000"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Package",
+      "value": "Crystal Wing"
+    },
+    {
+      "trait_type": "Dragon Color",
+      "value": "Crystal White"
+    },
+    {
+      "trait_type": "Breath",
+      "value": "Golden Flame"
+    },
+    {
+      "trait_type": "Wings",
+      "value": "Golden Sovereign Wings"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Molten Gold"
+    },
+    {
+      "trait_type": "Horns",
+      "value": "Crown Horns"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Waterfall Bridges"
+    },
+    {
+      "trait_type": "City District",
+      "value": "Bridge District"
+    },
+    {
+      "trait_type": "Aura",
+      "value": "None"
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 7747
+    },
+    {
+      "trait_type": "Generation",
+      "value": "Genesis"
+    }
+  ]
+}

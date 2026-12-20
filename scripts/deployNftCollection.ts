@@ -1,3 +1,4 @@
+import { spawnSync } from 'node:child_process';
 import { readFileSync } from 'node:fs';
 import { Address, toNano } from '@ton/core';
 import { compile, NetworkProvider } from '@ton/blueprint';
@@ -13,28 +14,15 @@ type ProjectConfig = {
   itemMetadataBaseUrl: string;
 };
 
-export function assertMetadataReady(supply: number) {
-  const collectionMetadata = JSON.parse(readFileSync('collection.json', 'utf8')) as {
-    image?: string;
-  };
-  if (!collectionMetadata.image || !/^https:\/\//.test(collectionMetadata.image)) {
-    throw new Error('Set collection.json image to a public HTTPS artwork URL before deployment.');
-  }
-
-  for (let index = 1; index <= supply; index += 1) {
-    const path = `assets/items/${String(index).padStart(4, '0')}.json`;
-    let item: { image?: string };
-    try {
-      item = JSON.parse(readFileSync(path, 'utf8')) as { image?: string };
-    } catch (error) {
-      if (error instanceof Error && 'code' in error && error.code === 'ENOENT') {
-        throw new Error(`Missing ${path}; all ${supply} metadata files are required before deployment.`);
-      }
-      throw error;
-    }
-    if (!item.image || !/^https:\/\//.test(item.image)) {
-      throw new Error(`${path} must contain a public HTTPS image URL before deployment.`);
-    }
+export function assertMetadataReady() {
+  const validation = spawnSync(process.execPath, ['scripts/validate-collection.mjs'], {
+    encoding: 'utf8',
+  });
+  if (validation.stdout) process.stdout.write(validation.stdout);
+  if (validation.stderr) process.stderr.write(validation.stderr);
+  if (validation.error) throw validation.error;
+  if (validation.status !== 0) {
+    throw new Error(validation.stderr.trim() || 'Collection metadata validation failed.');
   }
 }
 
@@ -60,7 +48,7 @@ export async function run(provider: NetworkProvider) {
   if (!ownerAddress) {
     throw new Error('Connect a Testnet wallet to set the collection owner.');
   }
-  assertMetadataReady(config.supply);
+  assertMetadataReady();
 
   const royaltyAddress = Address.parse(config.royaltyDestination);
   const proceedsAddress = Address.parse(config.royaltyDestination);

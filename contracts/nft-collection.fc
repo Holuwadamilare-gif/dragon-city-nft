@@ -71,15 +71,16 @@ slice calculate_nft_item_address(int wc, cell state_init) {
     .begin_parse();
 }
 
+builder store_decimal(builder b, int value) {
+  if (value >= 10) {
+    b = store_decimal(b, value / 10);
+  }
+  return b.store_uint(48 + (value % 10), 8);
+}
+
 cell item_content_for_index(int item_index) inline {
-  int item_number = item_index + 1;
-  return begin_cell()
-    .store_uint(48 + (item_number / 1000), 8)
-    .store_uint(48 + ((item_number / 100) % 10), 8)
-    .store_uint(48 + ((item_number / 10) % 10), 8)
-    .store_uint(48 + (item_number % 10), 8)
-    .store_uint(0x2e6a736f6e, 40)
-    .end_cell();
+  builder b = store_decimal(begin_cell(), item_index + 1);
+  return b.store_uint(0x2e6a736f6e, 40).end_cell();
 }
 
 () deploy_nft_item(int item_index, cell nft_item_code, slice owner_address, int amount, cell item_content) impure {

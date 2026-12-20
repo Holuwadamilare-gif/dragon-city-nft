@@ -1,0 +1,32 @@
+[
+  {
+    "rarity": "Common",
+    "name": "Ember Hatchling",
+    "count": 500
+  },
+  {
+    "rarity": "Rare",
+    "name": "Crystal Wing",
+    "count": 300
+  },
+  {
+    "rarity": "Epic",
+    "name": "Sapphire Guardian",
+    "count": 120
+  },
+  {
+    "rarity": "Legendary",
+    "name": "Golden Sovereign",
+    "count": 60
+  },
+  {
+    "rarity": "Mythic",
+    "name": "Crystal Fire King",
+    "count": 19
+  },
+  {
+    "rarity": "1/1 Genesis",
+    "name": "The First Dragon",
+    "count": 1
+  }
+]
