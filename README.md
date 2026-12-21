@@ -2,6 +2,10 @@
 
 A 1,000-item fantasy dragon city NFT collection for the TON Testnet.
 
+## Browser drum machine
+
+Open `index.html` in a modern browser to use the standalone drum machine. It uses the Web Audio API to synthesize drum sounds, so no audio files or additional dependencies are needed. Click steps to build a 16-step loop, adjust tempo, swing, and volume, or use the keyboard shortcuts shown in the interface.
+
 ## Collection details
 
 | Field | Value |
