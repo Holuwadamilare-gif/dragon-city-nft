@@ -55,4 +55,11 @@ The connected wallet becomes collection owner. Mint from a connected Testnet wal
 DRAGON_CITY_COLLECTION_ADDRESS=<deployed-address> npm run mint:testnet
 ```
 
+host: api.getgems.io
+collectionAddress: EQBum6h2dUZ9c2gKByIzvcaE5iptJaBYBPxnqY8sDTn1ztg6
+authorization: 1797801677189-mainnet-51052-a-Lp3VDpgqfvmJg0WEkP4ET8Ec59L0LVTSsqVrHUuqcXCIUxUX
+
+host: api.getgems.io
+collectionAddress: EQAhFgPuuzas3geGR6AQ0MuI-0bY_Uf7Wt5AKsGRSzpumIw-
+authorization: 1797683153279-mainnet-50953-a-cHjocQhetLL9JRzbS3VgshnSSqXEb2d15sEWOmFG7mR5SjlW
 `npm run validate:metadata` checks the collection configuration and available item metadata. Testnet deployment and minting require a funded Testnet wallet; never put seed phrases or private keys in the repository.
