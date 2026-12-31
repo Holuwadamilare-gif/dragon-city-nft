@@ -1,0 +1,10 @@
+# Lockfiles and dependency manifests
+package-lock.json linguist-generated=true
+yarn.lock linguist-generated=true
+pnpm-lock.yaml linguist-generated=true
+
+# Generated NFT metadata, build outputs, and minified code
+metadata/*.json linguist-generated=true
+dist/** linguist-generated=true
+*.min.js linguist-generated=true
+*.svg linguist-generated=true
