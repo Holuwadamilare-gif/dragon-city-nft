@@ -1,0 +1,4 @@
+• Dependency lockfiles & caches: package-lock.json, yarn.lock, pnpm-lock.yaml, or accidentally committed node_modules/ / artifacts/ / cache/ folders from Hardhat or Foundry.
+• Generated NFT metadata & assets: Bulk .json token metadata files (e.g., 1.json through 10000.json), provenance hashes, or unoptimized .svg files.
+• ABI / TypeChain outputs: Auto-generated contract bindings (typechain-types/), flattened Solidity files, or large deployment JSON logs.
+• Boilerplate / UI libraries: Vendored frontend templates, icon packs, or copied smart contract libraries (like OpenZeppelin) instead of package imports.
