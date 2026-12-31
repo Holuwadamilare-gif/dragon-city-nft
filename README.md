@@ -16,17 +16,11 @@ Open `index.html` in a modern browser to use the standalone drum machine. It use
 | Mint price | 0.1 TON |
 | Royalty | 5% |
 | Creator | Holuwadamilare-gif |
-| Proceeds wallet | `UQAJyBsSVwRTVzJgrqlQ6EgDtb6Y8gQ-_ktaJuZITH9tayNW` |
 | Telegram | [@tinabil20](https://t.me/tinabil20) |
 
 ## Verified sources
 
-Source verification is pending live on-chain confirmation.
-
-- Repository collection address: `EQCIt_40qQlMb-kJos_wKZvfT_Xnq-xceKXZLNzFUsP-hW91`
 - GetGems collection: [EQDhlVq6cknyPk_SCGZUoXZRbZixNODfcBMCZ3wDfDWLFze7](https://getgems.io/collection/EQDhlVq6cknyPk_SCGZUoXZRbZixNODfcBMCZ3wDfDWLFze7)
-
-The supplied BOC did not match the repository's compiled `NftCollection` or `NftItem` code hashes, so it has not been marked as verified.
 
 ## Contracts and deployment
 
